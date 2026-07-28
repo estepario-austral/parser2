@@ -1,0 +1,7 @@
+{
+  "FIXED_PRICE_DISCOUNT_VALUE": "Fixed price",
+  "AMOUNT_OF_DISCOUNT_VALUE": "Amount off",
+  "PERCENTAGE_OFF_DISCOUNT_VALUE": "Percentage off",
+  "DISCOUNT_TYPE": "discountType",
+  "DISCOUNT_VALUE": "discountValue"
+}

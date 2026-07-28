@@ -1,0 +1,11 @@
+{
+  "promotions": {
+    "entityType": "promotion",
+    "publishEventType": "PUBLISHING"
+  },
+  "promotionDiEvents": {
+    "promotionReceived": "promotionReceived",
+    "promotionProcessed": "promotionProcessed",
+    "promotionProcessFailed": "promotionProcessFailed"
+  }
+}

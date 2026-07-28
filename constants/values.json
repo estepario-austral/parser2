@@ -1,0 +1,89 @@
+{
+  "paymentOptions": {
+    "CMR_PANGUI_VALUE": "TF",
+    "FPAY_WITH_CMR_PANGUI_VALUE": "2",
+    "FPAY_WITH_CMR_AND_EXTERNAL_PANGUI_VALUE": "22",
+    "ALL_PAYMENTS": "1",
+    "CMR_CREDIT_JARVIS_VALUE": "CMR_CREDIT_CARD",
+    "FALABELLA_DEBIT_JARVIS_VALUE": "BANCO_FALABELLA_DEBIT_CARD",
+    "EXTERNAL_DEBIT_JARVIS_VALUE": "EXTERNAL_DEBIT_CARD",
+    "EXTERNAL_CREDIT_JARVIS_VALUE": "EXTERNAL_CREDIT_CARD",
+    "EXTERNAL_SVA_WALLET_JARVIS_VALUE": "SVA_WALLET",
+    "FALABELLA_WALLET_VALUE": "WALLET",
+    "FALABELLA_PINPAD_CARD_VALUE": "PINPAD_CARD"
+  },
+  "subpaymentOptions": {
+    "FPAY_SUBTYPE_SVA_EXTERNAL_PANGUI_VALUE": "1",
+    "FPAY_SUBTYPE_CMR_PANGUI_VALUE": "2",
+    "FPAY_SUBTYPE_EXTERNAL_PANGUI_VALUE": "3"
+  },
+  "panguiStatus": {
+    "ACTIVE": "V",
+    "INACTIVE": "I"
+  },
+  "jarvisEvents": {
+    "PUBLISHED": "PUBLISHED",
+    "DISABLED": "DISABLED",
+    "ARCHIVED": "ARCHIVED"
+  },
+  "coupons": {
+    "BASE_FORMAT": "PANGUI@{0}",
+    "PANGUI_VALUE": "cupon"
+  },
+  "discountLists": {
+    "DISCOUNT_LIST_VALUE": "lista_desc"
+  },
+  "stackabilityOptions": {
+    "CUMULATIVE": "S",
+    "NON_CUMULATIVE": "N",
+    "BEST_DISCOUNT": "O",
+    "FINAL_DISCOUNT": "A",
+    "BEST_FINAL_DISCOUNT": "D",
+    "SINGLE_DISCOUNT": "X"
+  },
+  "stackabilityTypes": {
+    "STACKABLE": "Stackable",
+    "NON_STACKABLE": "Non Stackable",
+    "FINAL": "Final Discount"
+  },
+  "priorityLimits": {
+    "LOWEST": 0,
+    "HIGHEST": 6
+  },
+  "panguiPrecioAfecto": {
+    "SRX": "0",
+    "NORMAL": "1"
+  },
+  "valueMappings": {
+    "precio_afecto": {
+      "0": "SRX",
+      "1": "normal"
+    }
+  },
+  "sellerValues":{
+    "SELLERID": "FALABELLA_CHILE",
+    "SELLERNAME": null
+  },
+  "departmentCategories" :["01", "02", "03", "04", "05"],
+  "state": {
+    "DRAFT": "DRAFT",
+    "PUBLISHING":"PUBLISHING",
+    "PUBLISHED": "PUBLISHED",
+    "MODIFYING":"MODIFYING",
+    "DISABLING": "DISABLING",
+    "DISABLED": "DISABLED",
+    "ARCHIVING":"ARCHIVING",
+    "ARCHIVED": "ARCHIVED"
+  },
+  "executionType": {
+    "FUTURO": "F",
+    "INMEDIATO": "I"
+  },
+  "prorationValues": {
+    "PRORATE_OVER_PROMOTED_ITEMS":"Prorate over promoted items"
+  },
+  "apiRetryAttributes": {
+    "apiRetriableStatusCodes": [520, 524, 500],
+    "apiRetriableErrorCodes": ["ECONNRESET"]
+  }
+}

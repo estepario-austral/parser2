@@ -1,0 +1,56 @@
+{
+  "exceptionMessages": {
+    "invalidPromotion": {
+      "base": "Invalid promotion:",
+      "emptyBenefit": "Benefits are null. PanguiUserCode: {0}",
+      "multiBenefits": "Multi benefits promotion disabled. PanguiUserCode: {0}",
+      "invalidOfferType": "Unrecognized offer type. PanguiUserCode: {0}",
+      "invalidPriceType": "Unrecognized price type",
+      "emptyCondition": "Conditions are null. PanguiUserCode: {0}",
+      "invalidBenefit": "Benefits are invalid. PanguiUserCode: {0}",
+      "invalidStoreType": "Invalid store information. PanguiUserCode: {0}",
+      "invalidStackability": "Invalid stackability option. PanguiUserCode: {0}",
+      "invalidPriority": "Invalid priority. PanguiUserCode: {0}",
+      "invalidCustomerSegment": "Invalid customer segment. PanguiUserCode: {0}",
+      "invalidCustomerEvenType": "Invalid customer event type. PanguiUserCode: {0}",
+      "existsCompanySaleRules": "Company sale promotions not supported. PanguiUserCode: {0}",
+      "invalidCondition": "Conditions are invalid.{1} PanguiUserCode: {0}",
+      "invalidConditionOperator": "Promotions not applicable for stores. PanguiUserCode: {0}",
+      "invalidValue": "Values are invalid. PanguiUserCode: {0}",
+      "invalidDiscountList": "Discount list is invalid. PanguiUserCode: {0}",
+      "invalidDiscountListCombo": "Discount list Combo is invalid. PanguiUserCode: {0}",
+      "invalidConditionLength": "Condition has invalid length",
+      "invalidSkuLength": "Condition detail list has invalid length",
+      "initialParseBenefits": "Error parsing initials Benefits Values",
+      "initialParseConditions": "Error parsing initials Conditions Values",
+      "existsCustomerSegmentRules": "Customer segment promotions not supported. PanguiUserCode: {0}",
+      "existsCustomerEventTypeRules": "Customer Event Type promotions not supported. PanguiUserCode: {0}",
+      "attributeNotFound": "Attribute UUID not found",
+      "invalidDateToFormat": "Invalid date to format",
+      "emptyPanguiUserCode": "Pangui user code is empty",
+      "globalConditionsPromotion": "Global conditions in promotions disabled. PanguiUserCode: {0}",
+      "invalidTemplate": "Promotion Structure not supported. PanguiUserCode: {0}",
+      "invalidStructure": "Promotion Structure not supported",
+      "rejectPublishingDiscountLists": "Publishing of Promotions including discount lists is Disabled. PanguiUserCode: {0}",
+      "rejectInformativeCoupons": "Process Informative Coupon is Disabled. PanguiUserCode: {0}",
+      "rejectDiscountLists": "Process Discount Lists is Disabled. PanguiUserCode: {0}",
+      "rejectFutureExcecution": "Process Futuro Excecution is Disabled. PanguiUserCode: {0}",
+      "disabledInvalidPromotion": "Disabled Invalid Promotion. PanguiUserCode: {0}",
+      "multiBenefitsBxgyOfferType": "Non bxgy offer type. PanguiUserCode: {0}",
+      "notSupportedBenefits": {
+        "EntregaCuponSeriado": "Promotions with coupons are disabled. PanguiUserCode: {0}"
+      }
+    },
+    "promotionRejected": {
+      "base": "Promotion creation/update failed:",
+      "unsupportedPromotionStatusToCreate": "Unsupported Promotion Status to create: status: {0}, panguiUserCode: {1}"
+    },
+    "failedToParsePromotion": {
+      "invalidXMLFile": "Invalid XML File",
+      "invalidOperation": "Invalid Operation: PRM_RECARGA.operacion: {0}"
+    },
+    "updateFailed": {
+      "archivedPromotionUpdateNotAllowed": "Cannot update archived promotion. PanguiUserCode: {0}"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "CHEAPER_ITEM_HEADER": "ItemMasBaratoGratis",
+  "CONDITION_DISCOUNT_HEADER": "DescuentoACondicion",
+  "CLIENT_COMPLIES_EVENT_HEADER": "SiClienteCumpleEvent",
+  "GIFT_CONDITIONS_HEADER": "RegaloCondiciones",
+  "TOTAL_DISCOUNT_CONDITION_HEADER": "DescAlTotal",
+  "COMBO_CONDITIONS_HEADER": "ComboCondiciones",
+  "APPLY_COMBO_CONDITIONS_HEADER": "AplicaCombo",
+  "ITEM_EXISTS_HEADER": "SiExisteItem",
+  "PAYMENT_COMPLIES_HEADER": "SiPagoCumpleQue",
+  "MINIMUM_AMOUNT_HEADER": "MontoMinimo",
+  "RANGE_AMOUNT_QUANTITY_HEADER": "RangoMontoCant",
+  "CUSTOMER_COMPLIES_HEADER": "SiClienteCumpleQue",
+  "FOR_EVERY_ITEM_HEADER": "ParaTodoItem",
+  "COMPLIES_HEADER": "SiCumpleQue",
+  "COUPON_HEADER": "EntregaCupon",
+  "DISCOUNT_LIST": "ListaDescuentos",
+  "CHEAPER_ITEM_WITH_DESC_HEADER": "ItemMasBaratoConDesc",
+  "ITEM_DISCOUNT_HEADER": "DescuentoItems",
+  "DELIVERY_PRODUCT": "EntregaProducto",
+  "ATTRIBUTE_NOT_EXISTS": "SiNoExisteJerAtrib"
+}

@@ -1,0 +1,19 @@
+{
+  "AND": "AND",
+  "EQUAL_TO": "isEqualTo",
+  "EQUAL": "isEqual",
+  "OR": "OR",
+  "EQUALS_SIGN": "=",
+  "IN": "in",
+  "NOT_IN": "notin",
+  "GREATER_THAN_OR_EQUAL_SIGN": ">=",
+  "LESS_THAN_OR_EQUAL_SIGN": "<=",
+  "NOT_EQUALS_SIGN": "<>",
+  "ANY_OF": "anyOf",
+  "NONE_OF": "noneOf",
+  "DELIMITER": "::",
+  "DELIMITER_CHAR": ":",
+  "SPACE_CHAR": " ",
+  "EMPTY_CHAR": "",
+  "GLOBAL": "g"
+}

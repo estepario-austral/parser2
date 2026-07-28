@@ -1,0 +1,20 @@
+{
+  "UAT": {
+    "skuHost": "https://api-ftc-qa.falabella.tech/mrch-rtpr-retail-product-master-data/v3",
+    "barcodeHost": "https://api-qa-ftc-sc.falabella.com/mrch-rtpr-retail-product-master-data",
+    "skuAuthHost": "https://api-qa-ftc-sc.falabella.com/mrch-rtpr/v3/authorization",
+    "barcodeAuthHost": "https://api-qa-ftc-sc.falabella.com/mrch-rtpr/v3/authorization",
+    "productInjectionTopic": "projects/seller-platforms-staging/topics/marketplace-store-product-internal-topic",
+    "aggregatorHost": "https://seller-platforms-staging.osmos.services/store-product-aggregator/pubsub-message/source/dead-letter",
+    "audience": "https://seller-platforms-staging.osmos.services"
+  },
+  "PROD": {
+    "skuHost": "https://api-prod-ftc-sc.falabella.com/mrch-rtpr/v2",
+    "barcodeHost": "https://api-prod-ftc-sc.falabella.com/mrch-rtpr-retail-product-master-data",
+    "skuAuthHost": "https://api-prod-ftc-sc.falabella.com/mrch-rtpr/v1/authorization",
+    "barcodeAuthHost": "https://api-prod-ftc-sc.falabella.com/mrch-rtpr-retail-product-master-data/v3/authorization",
+    "productInjectionTopic": "projects/seller-platforms-prod/topics/marketplace-store-product-internal-topic",
+    "aggregatorHost": "https://seller-platforms.falabella.services/store-product-aggregator/pubsub-message/source/dead-letter",
+    "audience": "https://seller-platforms.falabella.services"
+  }
+}

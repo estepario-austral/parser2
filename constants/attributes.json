@@ -1,0 +1,1736 @@
+[
+  {
+    "attributes": [
+      {
+        "id": "ce0baae1-5f0a-5f38-9998-182d6ccf442e",
+        "name": "value",
+        "isRuntime": true,
+        "entity": {
+          "name": "bin",
+          "domain": "payment"
+        }
+      },
+      {
+        "entity": { "domain": "shipping", "name": "shippingGroup" },
+        "id": "8df5a369-8d2a-5080-a435-9b349e58f67d",
+        "name": "deliveryMethod",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "offer" },
+        "id": "22232431-3af5-5b48-8134-59639ebbe2b9",
+        "name": "numberOfInstallments",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "payment", "name": "issuer" },
+        "id": "26177ac9-03f7-59e0-86bb-faf2dde7a966",
+        "name": "value",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "item" },
+        "id": "33f192c8-bc5b-541a-8d97-f73bdda1fda3",
+        "name": "qtyToDiscount",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "shipping", "name": "shippingGroup" },
+        "id": "45d238ad-d8d3-504d-b79c-a2c9f5f9f867",
+        "name": "shippingAddressCity",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "offer" },
+        "id": "498270eb-dfbc-54d7-a548-acde3f443086",
+        "name": "informativeCouponCode",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "shipping", "name": "shippingGroup" },
+        "id": "5197f4e9-7b93-5e26-9004-49ddc474933c",
+        "name": "slotType",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "item" },
+        "id": "5b9d75f1-2536-57d8-ba39-057ea5c0500c",
+        "name": "qtyToBuy",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "item" },
+        "id": "6005e18e-5b65-50dd-89ed-84db3d0b44d0",
+        "name": "spend",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "pricing", "name": "item" },
+        "id": "728bd175-dcbe-5ddb-8a92-07146eb213df",
+        "name": "value",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "offer" },
+        "id": "746e81fb-877e-5598-bb38-61539dab93f1",
+        "name": "maxDiscount",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "user", "name": "segment" },
+        "id": "8f4f48d6-9f1f-5226-bc85-cf47ee4d95a2",
+        "name": "value",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "shipping", "name": "shippingGroup" },
+        "id": "90817c0a-a050-5323-bbdf-b9c4d917770e",
+        "name": "logisticsClass",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "payment", "name": "option" },
+        "id": "92b90c20-0d2c-5fdb-8b72-a596c1756e89",
+        "name": "value",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "cart", "name": "cartTotal" },
+        "id": "95183943-2722-5040-91f6-f380fdc8dee7",
+        "name": "value",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "offer" },
+        "id": "9bb9a44d-7e28-573d-bb57-1a501a3f065a",
+        "name": "rate",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "offer" },
+        "id": "b255519a-b15c-51ec-84cd-0192b8f4c6aa",
+        "name": "discountValue",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "shipping", "name": "shippingGroup" },
+        "id": "b4b10bf2-8c1b-5958-bb1e-6c07cf182f8e",
+        "name": "shippingAddressMunicipal",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "payment", "name": "amount" },
+        "id": "b9a4aab3-9f81-5bae-adbf-7e3635d6b477",
+        "name": "value",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "offer" },
+        "id": "beb2b904-d775-583b-a2ce-c81927084ea4",
+        "name": "discountType",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "payment", "name": "provider" },
+        "id": "e8bd7c2a-a4b1-55a5-a4e1-52fa3b7861d0",
+        "name": "value",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "shipping", "name": "shippingGroup" },
+        "id": "ef792ce4-e2c5-5dfd-a19e-15e6baca9c37",
+        "name": "shippingAddressState",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "pricing", "name": "item" },
+        "id": "f1ac3987-f68d-5b26-add1-8b82f78e9711",
+        "name": "priceType",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "catalog", "name": "category" },
+        "id": "4b0b194b-fac6-58b6-bd5e-e05fc7ca988b",
+        "name": "id",
+        "isRuntime": false
+      },
+      {
+        "entity": { "domain": "catalog", "name": "collection" },
+        "id": "d4c39d3e-6e8a-535f-8cc6-2ba8a411a59c",
+        "name": "id",
+        "isRuntime": false
+      },
+      {
+        "entity": { "domain": "catalog", "name": "variant" },
+        "id": "d7399818-6758-520d-bc54-38e32cdbb6bd",
+        "name": "id",
+        "isRuntime": false
+      },
+      {
+        "entity": { "domain": "general", "name": "store" },
+        "id": "b820e7ef-2981-550a-97ad-5860715737c7",
+        "name": "id",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "general", "name": "test" },
+        "id": "dd0c1cc7-d8bc-5d69-b176-452dca41c845",
+        "name": "test",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "offer" },
+        "id": "c4f75ed0-8163-55a7-aeed-611120b511c5",
+        "name": "offerType",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "item" },
+        "id": "67e332ae-f24a-52d3-9a30-3d68f16253c4",
+        "name": "applyDiscountTo",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "catalog", "name": "offering" },
+        "id": "9aafd71c-305f-5b1d-a17b-4bd5f2a9b43f",
+        "name": "sellerId",
+        "isRuntime": false
+      },
+      {
+        "entity": { "domain": "general", "name": "site" },
+        "id": "a188f602-37c7-5f19-bd24-b55fd0039108",
+        "name": "name",
+        "isRuntime": false
+      },
+      {
+        "entity": { "domain": "promotion", "name": "customFlags" },
+        "id": "7210261a-383b-59d4-bd45-f6e3e837a211",
+        "name": "name",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "general", "name": "channel" },
+        "id": "863c5ced-4a05-5e73-970e-8063b5de8eaa",
+        "name": "name",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "catalog", "name": "variant" },
+        "id": "c25d365c-8ee1-56c6-b30e-f7ebc163f2ea",
+        "name": "packageSize",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "offer" },
+        "id": "2ae63885-ebb7-50d1-87b1-2e2f5128bdfe",
+        "name": "discountListCode",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "promotion", "name": "offer" },
+        "id": "9f02acb5-41eb-5b7f-b55d-1692881a2fa0",
+        "name": "discountListId",
+        "isRuntime": true
+      },
+      {
+        "entity": { "domain": "catalog", "name": "brand" },
+        "id": "3046a70e-1186-51e5-bd34-8b15311b360e",
+        "name": "id",
+        "isRuntime": false
+      },
+      {
+        "entity": { "domain": "catalog", "name": "product" },
+        "id": "b13106dd-65a8-54fc-af9b-14edecd430a9",
+        "name": "id",
+        "isRuntime": false
+      },
+      {
+        "entity": { "domain": "catalog", "name": "variant" },
+        "id": "b63cf916-d6f7-5af4-8485-8933525d0303",
+        "name": "productType",
+        "isRuntime": false
+      },
+      {
+        "entity": { "domain": "catalog", "name": "style" },
+        "id": "01033150-ea0b-5fd0-891f-d3b90a134963",
+        "name": "id",
+        "isRuntime": false
+      },
+      {
+        "name": "name",
+        "id": "fd5b6632-d0d0-5ae5-9d04-68abe9542b4a",
+        "entity": {
+          "name": "season",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      }
+    ],
+    "tenant": "11a7e456-c115-4efe-bc96-f362f0407856",
+    "environment": "dev"
+  },
+  {
+    "tenant": "5f66269c-6d96-48fb-abe0-e91ae769c54c",
+    "environment": "staging",
+    "attributes": [
+      {
+        "id": "ce0baae1-5f0a-5f38-9998-182d6ccf442e",
+        "name": "value",
+        "isRuntime": true,
+        "entity": {
+          "name": "bin",
+          "domain": "payment"
+        }
+      },
+      {
+        "name": "name",
+        "id": "0e3952f3-a838-5085-96c1-6c5f087a696f",
+        "entity": {
+          "name": "channel",
+          "domain": "general"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "qtyToDiscount",
+        "id": "101a9969-e682-54ae-b4c5-9fc264092f83",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "applyDiscountTo",
+        "id": "0404e713-4ae5-553d-83ac-6b96e661f593",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountType",
+        "id": "c908cb48-6477-52c9-a4f4-4e60e43bcade",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "spend",
+        "id": "a24b3792-964c-59cb-83cb-566fbaddbe9e",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressMunicipal",
+        "id": "7d6238ba-5241-5e82-8be1-0ab0708b6052",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "qtyToBuy",
+        "id": "417cccde-8f4d-5ac2-b7a8-c6ca268301ad",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "logisticsClass",
+        "id": "79fad0e8-6434-52c8-ae01-f5e78c8f8884",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "offerType",
+        "id": "fad7b6ef-efd1-50a2-8f70-d691e7276a8c",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "slotType",
+        "id": "d44f4e17-02dd-5ffc-a48e-5027bc8d1649",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressCity",
+        "id": "45cddaa5-6c02-5b97-ba42-9db3edc9df1a",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "0f70e12e-1f53-5ad8-a1de-c1dde2a77875",
+        "entity": {
+          "name": "issuer",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "deliveryMethod",
+        "id": "a7b4516b-639c-5359-a138-4a2972dacae9",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "7e2e305c-5421-5cae-baf3-0676674ba62a",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "maxDiscount",
+        "id": "2380bd76-9fbd-57db-8cec-3792a85c5d43",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "466a701a-3e81-569b-8117-70d4e243b55b",
+        "entity": {
+          "name": "amount",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountValue",
+        "id": "e737e844-4573-5ff1-ab60-952bb1a77d6d",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "d5492e87-4d3e-5b2e-bd13-e5258b32f88c",
+        "entity": {
+          "name": "store",
+          "domain": "general"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "0f8be45d-37f3-53c8-a35f-420dfc332798",
+        "entity": {
+          "name": "cartTotal",
+          "domain": "cart"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "8510b2d6-7763-581e-b46f-70465525b683",
+        "entity": {
+          "name": "product",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "value",
+        "id": "d22cec74-cc4b-595c-b51f-40b71fd7b61a",
+        "entity": {
+          "name": "item",
+          "domain": "pricing"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "443745f9-f918-54d4-85db-bac7e4877e95",
+        "entity": {
+          "name": "brand",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "name",
+        "id": "fd5b6632-d0d0-5ae5-9d04-68abe9542b4a",
+        "entity": {
+          "name": "season",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "priceType",
+        "id": "9c4d7269-ccd0-53f8-898c-55bdcfddff37",
+        "entity": {
+          "name": "item",
+          "domain": "pricing"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "16e26ffc-3cd8-5c1b-90ab-45e1e2e51fbe",
+        "entity": {
+          "name": "category",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "numberOfInstallments",
+        "id": "d02b6a3e-0892-5b7e-bb0f-3578472a25d9",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressState",
+        "id": "b01c0784-1b77-54b3-962b-c6fe95c1a462",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "sellerId",
+        "id": "fdc58bbe-2eb8-5107-beb9-ea62d04b4f89",
+        "entity": {
+          "name": "offering",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "packageSize",
+        "id": "d2a1eb4f-452b-5c44-9950-f522832db05b",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "86e334b9-b2f0-56e9-949c-961ff61d8634",
+        "entity": {
+          "name": "option",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "f87b8f4e-4519-5e74-bbf8-7dac3e5d3efd",
+        "entity": {
+          "name": "segment",
+          "domain": "user"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "rate",
+        "id": "668bd70c-d747-5569-b283-f08404546463",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "6ca66c38-af35-5e55-9ec8-c749765f98df",
+        "entity": {
+          "name": "provider",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "26bf7d4f-a2f9-5b08-a45e-29ecd09d3265",
+        "entity": {
+          "name": "collection",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "informativeCouponCode",
+        "id": "59772741-331f-5b09-85d0-6d1e1fe7a082",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountListId",
+        "id": "4eed67ec-080d-56e5-ad31-97f958c11f87",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "be58ba9f-f0a5-5a78-9d89-a358975d117c",
+        "entity": {
+          "name": "style",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "productType",
+        "id": "3cc780da-fce7-5d35-85ad-7cd2cee68209",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      }
+    ]
+  },
+  {
+    "tenant": "5f66269c-6d96-48fb-abe0-e91ae769c54c",
+    "environment": "production",
+    "attributes": [
+      {
+        "id": "ce0baae1-5f0a-5f38-9998-182d6ccf442e",
+        "name": "value",
+        "isRuntime": true,
+        "entity": {
+          "name": "bin",
+          "domain": "payment"
+        }
+      },
+      {
+        "name": "name",
+        "id": "0e3952f3-a838-5085-96c1-6c5f087a696f",
+        "entity": {
+          "name": "channel",
+          "domain": "general"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "qtyToDiscount",
+        "id": "101a9969-e682-54ae-b4c5-9fc264092f83",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "applyDiscountTo",
+        "id": "0404e713-4ae5-553d-83ac-6b96e661f593",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountType",
+        "id": "c908cb48-6477-52c9-a4f4-4e60e43bcade",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "spend",
+        "id": "a24b3792-964c-59cb-83cb-566fbaddbe9e",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressMunicipal",
+        "id": "7d6238ba-5241-5e82-8be1-0ab0708b6052",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "qtyToBuy",
+        "id": "417cccde-8f4d-5ac2-b7a8-c6ca268301ad",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "logisticsClass",
+        "id": "79fad0e8-6434-52c8-ae01-f5e78c8f8884",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "offerType",
+        "id": "fad7b6ef-efd1-50a2-8f70-d691e7276a8c",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "slotType",
+        "id": "d44f4e17-02dd-5ffc-a48e-5027bc8d1649",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressCity",
+        "id": "45cddaa5-6c02-5b97-ba42-9db3edc9df1a",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "0f70e12e-1f53-5ad8-a1de-c1dde2a77875",
+        "entity": {
+          "name": "issuer",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "deliveryMethod",
+        "id": "a7b4516b-639c-5359-a138-4a2972dacae9",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "7e2e305c-5421-5cae-baf3-0676674ba62a",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "maxDiscount",
+        "id": "2380bd76-9fbd-57db-8cec-3792a85c5d43",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "466a701a-3e81-569b-8117-70d4e243b55b",
+        "entity": {
+          "name": "amount",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountValue",
+        "id": "e737e844-4573-5ff1-ab60-952bb1a77d6d",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "d31b03e9-c903-5091-a501-cf802c587f79",
+        "entity": {
+          "name": "store",
+          "domain": "general"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "0f8be45d-37f3-53c8-a35f-420dfc332798",
+        "entity": {
+          "name": "cartTotal",
+          "domain": "cart"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "8510b2d6-7763-581e-b46f-70465525b683",
+        "entity": {
+          "name": "product",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "value",
+        "id": "d22cec74-cc4b-595c-b51f-40b71fd7b61a",
+        "entity": {
+          "name": "item",
+          "domain": "pricing"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "443745f9-f918-54d4-85db-bac7e4877e95",
+        "entity": {
+          "name": "brand",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "name",
+        "id": "fd5b6632-d0d0-5ae5-9d04-68abe9542b4a",
+        "entity": {
+          "name": "season",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "priceType",
+        "id": "9c4d7269-ccd0-53f8-898c-55bdcfddff37",
+        "entity": {
+          "name": "item",
+          "domain": "pricing"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "16e26ffc-3cd8-5c1b-90ab-45e1e2e51fbe",
+        "entity": {
+          "name": "category",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "numberOfInstallments",
+        "id": "d02b6a3e-0892-5b7e-bb0f-3578472a25d9",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressState",
+        "id": "b01c0784-1b77-54b3-962b-c6fe95c1a462",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "sellerId",
+        "id": "fdc58bbe-2eb8-5107-beb9-ea62d04b4f89",
+        "entity": {
+          "name": "offering",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "packageSize",
+        "id": "d2a1eb4f-452b-5c44-9950-f522832db05b",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "86e334b9-b2f0-56e9-949c-961ff61d8634",
+        "entity": {
+          "name": "option",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "f87b8f4e-4519-5e74-bbf8-7dac3e5d3efd",
+        "entity": {
+          "name": "segment",
+          "domain": "user"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "rate",
+        "id": "668bd70c-d747-5569-b283-f08404546463",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "6ca66c38-af35-5e55-9ec8-c749765f98df",
+        "entity": {
+          "name": "provider",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "26bf7d4f-a2f9-5b08-a45e-29ecd09d3265",
+        "entity": {
+          "name": "collection",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "informativeCouponCode",
+        "id": "59772741-331f-5b09-85d0-6d1e1fe7a082",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountListId",
+        "id": "4eed67ec-080d-56e5-ad31-97f958c11f87",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "be58ba9f-f0a5-5a78-9d89-a358975d117c",
+        "entity": {
+          "name": "style",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "productType",
+        "id": "dffb7812-6988-5c9b-bfd3-b925ef328996",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      }
+    ]
+  },
+  {
+    "tenant": "f6adf6a4-7d13-4485-87dd-f78d5997543c",
+    "environment": "falabella",
+    "attributes": [
+      {
+        "id": "ce0baae1-5f0a-5f38-9998-182d6ccf442e",
+        "name": "value",
+        "isRuntime": true,
+        "entity": {
+          "name": "bin",
+          "domain": "payment"
+        }
+      },
+      {
+        "name": "name",
+        "id": "9bf6db3b-077a-504c-92f4-93bcba7536a1",
+        "entity": {
+          "name": "channel",
+          "domain": "general"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "qtyToDiscount",
+        "id": "bc6d626d-60c8-56e1-804e-5a495a52c02f",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "applyDiscountTo",
+        "id": "79ec9e80-78da-587e-bc4c-c0c91683ec29",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountType",
+        "id": "0cd91008-f395-591d-b3e4-a0f83f5e053f",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "spend",
+        "id": "013e3384-7cf0-5bd9-ad58-12eb9da40cd5",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressMunicipal",
+        "id": "08c57c85-cc7b-5d06-95d7-c2bbe7ae4c9c",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "qtyToBuy",
+        "id": "ac032b61-2fb4-53cd-b2b3-183cbf57134d",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "logisticsClass",
+        "id": "41b4f18a-0d80-59ac-ba48-871ce41774c4",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "offerType",
+        "id": "2c4cb9c8-1fd3-5f61-b146-361ffc588a6d",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "slotType",
+        "id": "00e26be9-55cc-56d0-a6d4-6c9cf54fb798",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressCity",
+        "id": "387abfc8-b44c-5553-89cd-f09ba60dbf83",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "089a6650-72b4-5e0e-8a2a-8022c34f137d",
+        "entity": {
+          "name": "issuer",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "deliveryMethod",
+        "id": "b2e37727-9571-5e87-adaa-c2b10f581bdf",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "a8f30fb1-ec0c-5905-97e6-e5bcacbf0adb",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "maxDiscount",
+        "id": "6c20e17b-5d9e-578e-b830-9be077a563b7",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "eab600d2-9a93-511f-9cb4-e5c401c952e3",
+        "entity": {
+          "name": "amount",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountValue",
+        "id": "c69cbe09-17cc-5303-8628-84ba060bfa14",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "09273751-2eea-5524-a6e8-0b8db205533b",
+        "entity": {
+          "name": "store",
+          "domain": "general"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "be9e7370-9991-51da-9730-f03cce94a4f6",
+        "entity": {
+          "name": "cartTotal",
+          "domain": "cart"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "80cfc6c6-21e6-527d-8d57-be4d9ccca3c0",
+        "entity": {
+          "name": "product",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "value",
+        "id": "770e0d9b-7bc5-5717-8535-e4c4cb52e47a",
+        "entity": {
+          "name": "item",
+          "domain": "pricing"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "1281d7f8-2664-5c8c-b173-2051afa9c7b7",
+        "entity": {
+          "name": "brand",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "name",
+        "id": "c2381cf3-0d15-54f0-828b-25f0738c79d3",
+        "entity": {
+          "name": "season",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "priceType",
+        "id": "968a82e3-881c-5c86-bb64-a4f8788af9ec",
+        "entity": {
+          "name": "item",
+          "domain": "pricing"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "f9cb927f-2823-5486-ac8b-567c224f629a",
+        "entity": {
+          "name": "category",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "numberOfInstallments",
+        "id": "b0605eb3-abf9-542f-96bb-bed85f7e9d46",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressState",
+        "id": "7e21f9f6-e9de-51c7-ad75-6ca3c6bb0b3a",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "sellerId",
+        "id": "39411fb7-37a0-5ad3-8d26-7cb2ca6f266c",
+        "entity": {
+          "name": "offering",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "packageSize",
+        "id": "0d7a4652-c401-5029-98ba-06003936203e",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "bebb6889-a6ae-54dc-a4e2-e4241e22d14a",
+        "entity": {
+          "name": "option",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "3ff18c90-51df-5610-a3ed-136c99335347",
+        "entity": {
+          "name": "segment",
+          "domain": "user"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "rate",
+        "id": "5e36ae0a-1507-5309-a0a6-511161f5de3e",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "57a974a1-26ee-511f-a49b-f456dd9298e4",
+        "entity": {
+          "name": "provider",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "96b889fe-01f8-52af-a845-c35cf266b18c",
+        "entity": {
+          "name": "collection",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "informativeCouponCode",
+        "id": "1e9689b5-4941-5201-823c-26ac5501f18e",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountListId",
+        "id": "409a7e7e-7971-57c0-a9d7-d586d078dd77",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "bace97df-91b5-5e7c-a194-85be04cbc55a",
+        "entity": {
+          "name": "style",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "productType",
+        "id": "8f06534b-8dc3-5f91-9150-95567ff0f89c",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      }
+    ]
+  },
+  {
+    "tenant": "4a084c30-1916-4e8b-b500-dc5d9ff73ab4",
+    "environment": "dev",
+    "attributes": [
+      {
+        "id": "ce0baae1-5f0a-5f38-9998-182d6ccf442e",
+        "name": "value",
+        "isRuntime": true,
+        "entity": {
+          "name": "bin",
+          "domain": "payment"
+        }
+      },
+      {
+        "name": "deliveryMethod",
+        "id": "076d14ef-f06d-5bdd-bd01-759b7a103d01",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "maxDiscount",
+        "id": "3a100042-a341-5436-b619-86f516b7d679",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "qtyToDiscount",
+        "id": "6a643fbc-5376-590b-84ca-d107c817c4e7",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "3022cd2b-631f-5bac-b2c1-1c334e1b497b",
+        "entity": {
+          "name": "option",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountValue",
+        "id": "ab37e513-de45-5006-ba4a-c53239193b42",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "spend",
+        "id": "fce2b911-0ad5-5bb4-9865-285738560af3",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "numberOfInstallments",
+        "id": "380e16bf-9420-5d91-a254-ecb60316c73c",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressState",
+        "id": "6526232c-1d78-5511-9ec9-762c84a467e8",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "packageSize",
+        "id": "e2d9cf0d-7b18-5e09-ac62-24ee213f1c88",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "96a5a0c5-2ca5-5f7f-95e0-a42aec612762",
+        "entity": {
+          "name": "provider",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "81410985-c0c9-5d8a-b206-9956063acf22",
+        "entity": {
+          "name": "amount",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "b8bb1fff-24ec-5111-adc4-72059d961b36",
+        "entity": {
+          "name": "store",
+          "domain": "general"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "logisticsClass",
+        "id": "5c363407-9077-519c-907c-f8f101d86875",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "shippingAddressCity",
+        "id": "af1c3d68-9228-59a4-a232-b799a15825ac",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountType",
+        "id": "18731453-6da0-52a3-87dd-bb85c7eb3907",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "b3d10117-2b1f-5303-99ab-72243fb294eb",
+        "entity": {
+          "name": "cartTotal",
+          "domain": "cart"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "6818c2e1-1411-5589-9f75-c787edd16b3b",
+        "entity": {
+          "name": "issuer",
+          "domain": "payment"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "informativeCouponCode",
+        "id": "c9142321-e7a8-5e8a-99e0-dafde42db399",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "c3c6b7b8-b74b-5098-8585-1a14f1c08d17",
+        "entity": {
+          "name": "brand",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "name",
+        "id": "fd5b6632-d0d0-5ae5-9d04-68abe9542b4a",
+        "entity": {
+          "name": "season",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "shippingAddressMunicipal",
+        "id": "fa56a2d7-e4a7-5118-9ac5-ed3d2e0441fc",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "value",
+        "id": "c9893ab7-8d31-556c-8a1b-4267c1a0e954",
+        "entity": {
+          "name": "segment",
+          "domain": "user"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "priceType",
+        "id": "eb3d83cb-52c2-54ae-9582-f4960494b1ef",
+        "entity": {
+          "name": "item",
+          "domain": "pricing"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "slotType",
+        "id": "916bee75-af87-56a4-8ae6-f3055425ba38",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "sellerId",
+        "id": "8eb1a88f-ba25-5dd0-bdee-8767adea6ecf",
+        "entity": {
+          "name": "offering",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "id",
+        "id": "33028f87-04fb-59d7-9cea-c91b8fc84efe",
+        "entity": {
+          "name": "product",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "value",
+        "id": "8110f431-6224-5a21-8b58-10a45868aca0",
+        "entity": {
+          "name": "item",
+          "domain": "pricing"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "deliveryCost",
+        "id": "8a45e909-b012-5ad3-a04a-5f9849f82ea4",
+        "entity": {
+          "name": "shippingGroup",
+          "domain": "shipping"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "name",
+        "id": "ac9d6749-b5df-5ab1-be17-4840f524135f",
+        "entity": {
+          "name": "site",
+          "domain": "general"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "rate",
+        "id": "bad71424-bc84-561d-bf02-f5f743dfd476",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "274271fb-748d-5d0e-b11f-9dfb416fa20a",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "qtyToBuy",
+        "id": "33e121db-7b97-5af8-8b8e-687845a1a7ed",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "name",
+        "id": "0bbdf02b-3a17-515d-90d5-045b27a902ab",
+        "entity": {
+          "name": "customFlags",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "applyDiscountTo",
+        "id": "55bcf2f7-628f-5b8b-bdcf-6668465b626d",
+        "entity": {
+          "name": "item",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountListId",
+        "id": "a25be929-5e40-5cdd-8c8d-7d0df425214f",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "discountListCode",
+        "id": "a0be6046-5522-52d8-b689-4cc074eedc41",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "id",
+        "id": "30a2c2dc-a26b-5e39-8788-94bf12f014c8",
+        "entity": {
+          "name": "category",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "id",
+        "id": "9e82ff61-610d-59a8-adb7-f788bc469c2b",
+        "entity": {
+          "name": "collection",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "offerType",
+        "id": "066d5c63-cdb0-55be-bdbb-a2addc50ca69",
+        "entity": {
+          "name": "offer",
+          "domain": "promotion"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "name",
+        "id": "26f13315-e674-5c68-9c0e-e89feac12c1c",
+        "entity": {
+          "name": "channel",
+          "domain": "general"
+        },
+        "isRuntime": true
+      },
+      {
+        "name": "productType",
+        "id": "3cc780da-fce7-5d35-85ad-7cd2cee68209",
+        "entity": {
+          "name": "variant",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      },
+      {
+        "name": "id",
+        "id": "ccd1334c-78ab-501f-806d-67efae808931",
+        "entity": {
+          "name": "style",
+          "domain": "catalog"
+        },
+        "isRuntime": false
+      }
+    ]
+  }
+]
